@@ -17,7 +17,7 @@ tus aparatos.
 
 - **Releases de este repositorio:** https://github.com/kinotvapp/kino-light/releases/latest (un APK por arquitectura y el universal)
 - **archive.org:** https://archive.org/details/kino-app
-- **Downloader (Android TV / Fire TV):** códigos **6793041** o **7152029**
+- **Downloader (Android TV / Fire TV):** código **7702264**, o el de respaldo **7311825**
 - **Grupo de Telegram:** https://t.me/Kinoapptv · **Novedades:** https://t.me/KinoTVApk · **Ayuda:** @kinocodigo_bot
 - **Sugerencias:** https://www.reddit.com/r/KinoTv
 
